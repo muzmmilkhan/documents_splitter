@@ -1,0 +1,11 @@
+[project]
+name = "documents-splitter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain-community>=0.4.2",
+    "langchain-text-splitters>=1.2.0",
+    "tiktoken>=0.14.0",
+]
